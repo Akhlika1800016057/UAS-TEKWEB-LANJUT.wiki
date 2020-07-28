@@ -1,4 +1,5 @@
-                                                   *** Pembuatan Aplikasi CRUD TOKO BUKU ***
+                                                   *** PEMBUATAN APLIKASI CRUD TOKO BUKU ***
+
 
 Aplikasi yang akan saya buat kali ini adalah adalah aplikasi CRUD sederhana dengan nama Toko-Buku.
 Aplikasi ini akan memuat Create, Redad, Update dan Delete.
@@ -399,6 +400,9 @@ Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
 
 
 sehingga nanti ketika data dihapus, maka otomatis data akan hilang dari halaman aplikasi
+
+
+
 
 
 
